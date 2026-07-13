@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Rithin 
 
-<!--
-**jrk101/jrk101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer with a Python and ML background, currently learning Rust with a clear goal: land a fresher backend Rust role, then move into blockchain development.
 
-Here are some ideas to get you started:
+## What I'm doing right now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🦀 Learning Rust, working through "Zero To Production in Rust" by Luca Palmieri
+- 🎯 Targeting a fresher backend Rust role
+- 🔗 Long term goal: blockchain development
+- 📚 Tracking my learning progress publicly here on GitHub
+
+## Current focus
+
+Building `rust-newsletter-api`, a backend REST API in Rust using actix-web, tokio, and PostgreSQL, following along with Zero To Production in Rust as a real, production-style project rather than isolated exercises.
+
+## Background
+
+Coming from Python and machine learning, so I already understand core programming and system concepts. Rust is teaching me a stricter, more explicit way of thinking about memory, concurrency, and correctness, skills I want to carry directly into backend and eventually blockchain work.
