@@ -1,13 +1,12 @@
 # Hi, I'm Rithin 
 
-Backend developer with a Python and ML background, currently learning Rust with a clear goal: land a fresher backend Rust role, then move into blockchain development.
+Backend developer with a Python and ML background, currently learning Rust with a clear goal: land a backend Rust role.
 
 ## What I'm doing right now
 
-- 🦀 Learning Rust, working through "Zero To Production in Rust" by Luca Palmieri
-- 🎯 Targeting a fresher backend Rust role
-- 🔗 Long term goal: blockchain development
-- 📚 Tracking my learning progress publicly here on GitHub
+-  Learning Rust, working through "Zero To Production in Rust" by Luca Palmieri
+-  Targeting a fresher backend Rust role
+-  Tracking my learning progress publicly here on GitHub
 
 ## Current focus
 
